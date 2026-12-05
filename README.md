@@ -4,9 +4,9 @@
 <br>
 
 <div id="badges" align="center">
-    <!-- <a href="https://www.facebook.com/nguyen.trung.800827/?locale=vi_VN">
+    <a href="https://www.facebook.com/nguyen.trung.800827/?locale=vi_VN">
         <img src="https://img.shields.io/badge/Facebook-blue?style=for-the-badge&logo=facebook&logoColor=white" alt="facebook-badge" />
-    </a> -->
+    </a>
     <a href="mailto:thihachcf@gmail.com">
         <img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail&logoColor=white" alt="gmail-badge" />
     </a>
